@@ -1,0 +1,152 @@
+{
+  "season": 2026,
+  "week": 12,
+  "source": "https://www.poolhost.com/profootball/picks",
+  "captured_at": "2026-11-27T01:23:30Z",
+  "lines": [
+    {
+      "favorite": "LA",
+      "underdog": "GB",
+      "points": 2.5,
+      "raw": "GB at LA (home -2.5)",
+      "kickoff": "Wed. Nov. 25 - 08:00 PM",
+      "home_team": "LA",
+      "pool_game_id": "212"
+    },
+    {
+      "favorite": "CHI",
+      "underdog": "DET",
+      "points": 2.5,
+      "raw": "CHI at DET (home +2.5)",
+      "kickoff": "Thu. Nov. 26 - 01:00 PM",
+      "home_team": "DET",
+      "pool_game_id": "213"
+    },
+    {
+      "favorite": "DAL",
+      "underdog": "PHI",
+      "points": 8.5,
+      "raw": "PHI at DAL (home -8.5)",
+      "kickoff": "Thu. Nov. 26 - 04:30 PM",
+      "home_team": "DAL",
+      "pool_game_id": "214"
+    },
+    {
+      "favorite": "BUF",
+      "underdog": "KC",
+      "points": 3.0,
+      "raw": "KC at BUF (home -3)",
+      "kickoff": "Thu. Nov. 26 - 08:20 PM",
+      "home_team": "BUF",
+      "pool_game_id": "215"
+    },
+    {
+      "favorite": "DEN",
+      "underdog": "PIT",
+      "points": 3.0,
+      "raw": "DEN at PIT (home +3)",
+      "kickoff": "Fri. Nov. 27 - 03:00 PM",
+      "home_team": "PIT",
+      "pool_game_id": "216"
+    },
+    {
+      "favorite": "CIN",
+      "underdog": "NO",
+      "points": 10.0,
+      "raw": "NO at CIN (home -10)",
+      "kickoff": "Sun. Nov. 29 - 01:00 PM",
+      "home_team": "CIN",
+      "pool_game_id": "217"
+    },
+    {
+      "favorite": "HOU",
+      "underdog": "BAL",
+      "points": 6.5,
+      "raw": "BAL at HOU (home -6.5)",
+      "kickoff": "Sun. Nov. 29 - 01:00 PM",
+      "home_team": "HOU",
+      "pool_game_id": "219"
+    },
+    {
+      "favorite": "NYG",
+      "underdog": "IND",
+      "points": 6.5,
+      "raw": "NYG at IND (home +6.5)",
+      "kickoff": "Sun. Nov. 29 - 01:00 PM",
+      "home_team": "IND",
+      "pool_game_id": "220"
+    },
+    {
+      "favorite": "NYJ",
+      "underdog": "MIA",
+      "points": 3.5,
+      "raw": "NYJ at MIA (home +3.5)",
+      "kickoff": "Sun. Nov. 29 - 01:00 PM",
+      "home_team": "MIA",
+      "pool_game_id": "221"
+    },
+    {
+      "favorite": "MIN",
+      "underdog": "ATL",
+      "points": 7.0,
+      "raw": "ATL at MIN (home -7)",
+      "kickoff": "Sun. Nov. 29 - 01:00 PM",
+      "home_team": "MIN",
+      "pool_game_id": "222"
+    },
+    {
+      "favorite": "JAX",
+      "underdog": "TEN",
+      "points": 14.5,
+      "raw": "TEN at JAX (home -14.5)",
+      "kickoff": "Sun. Nov. 29 - 01:00 PM",
+      "home_team": "JAX",
+      "pool_game_id": "223"
+    },
+    {
+      "favorite": "LAC",
+      "underdog": "NE",
+      "points": 1.5,
+      "raw": "NE at LAC (home -1.5)",
+      "kickoff": "Sun. Nov. 29 - 04:05 PM",
+      "home_team": "LAC",
+      "pool_game_id": "226"
+    },
+    {
+      "favorite": "WAS",
+      "underdog": "ARI",
+      "points": 7.5,
+      "raw": "WAS at ARI (home +7.5)",
+      "kickoff": "Sun. Nov. 29 - 04:25 PM",
+      "home_team": "ARI",
+      "pool_game_id": "224"
+    },
+    {
+      "favorite": "SF",
+      "underdog": "SEA",
+      "points": 3.0,
+      "raw": "SEA at SF (home -3)",
+      "kickoff": "Sun. Nov. 29 - 04:25 PM",
+      "home_team": "SF",
+      "pool_game_id": "225"
+    },
+    {
+      "favorite": "CLE",
+      "underdog": "LV",
+      "points": 4.5,
+      "raw": "LV at CLE (home -4.5)",
+      "kickoff": "Sun. Nov. 29 - 08:20 PM",
+      "home_team": "CLE",
+      "pool_game_id": "218"
+    },
+    {
+      "favorite": "TB",
+      "underdog": "CAR",
+      "points": 3.0,
+      "raw": "CAR at TB (home -3)",
+      "kickoff": "Mon. Nov. 30 - 08:15 PM",
+      "home_team": "TB",
+      "pool_game_id": "227"
+    }
+  ]
+}
