@@ -1,0 +1,143 @@
+{
+  "season": 2026,
+  "week": 14,
+  "source": "https://www.poolhost.com/profootball/picks",
+  "captured_at": "2026-12-11T08:48:53Z",
+  "lines": [
+    {
+      "favorite": "MIN",
+      "underdog": "NE",
+      "points": 4.5,
+      "raw": "MIN at NE (home +4.5)",
+      "kickoff": "Thu. Dec. 10 - 08:15 PM",
+      "home_team": "NE",
+      "pool_game_id": "242"
+    },
+    {
+      "favorite": "BAL",
+      "underdog": "TB",
+      "points": 2.5,
+      "raw": "TB at BAL (home -2.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "BAL",
+      "pool_game_id": "243"
+    },
+    {
+      "favorite": "CAR",
+      "underdog": "NO",
+      "points": 5.5,
+      "raw": "NO at CAR (home -5.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "CAR",
+      "pool_game_id": "244"
+    },
+    {
+      "favorite": "CLE",
+      "underdog": "ATL",
+      "points": 3.5,
+      "raw": "ATL at CLE (home -3.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "CLE",
+      "pool_game_id": "245"
+    },
+    {
+      "favorite": "DET",
+      "underdog": "TEN",
+      "points": 9.5,
+      "raw": "TEN at DET (home -9.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "DET",
+      "pool_game_id": "246"
+    },
+    {
+      "favorite": "CHI",
+      "underdog": "MIA",
+      "points": 15.5,
+      "raw": "CHI at MIA (home +15.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "MIA",
+      "pool_game_id": "247"
+    },
+    {
+      "favorite": "DEN",
+      "underdog": "NYJ",
+      "points": 2.5,
+      "raw": "DEN at NYJ (home +2.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "NYJ",
+      "pool_game_id": "248"
+    },
+    {
+      "favorite": "PHI",
+      "underdog": "IND",
+      "points": 2.5,
+      "raw": "IND at PHI (home -2.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "PHI",
+      "pool_game_id": "249"
+    },
+    {
+      "favorite": "HOU",
+      "underdog": "WAS",
+      "points": 3.0,
+      "raw": "HOU at WAS (home +3)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "WAS",
+      "pool_game_id": "250"
+    },
+    {
+      "favorite": "KC",
+      "underdog": "CIN",
+      "points": 2.5,
+      "raw": "KC at CIN (home +2.5)",
+      "kickoff": "Sun. Dec. 13 - 01:00 PM",
+      "home_team": "CIN",
+      "pool_game_id": "252"
+    },
+    {
+      "favorite": "LV",
+      "underdog": "LAC",
+      "points": 3.0,
+      "raw": "LAC at LV (home -3)",
+      "kickoff": "Sun. Dec. 13 - 04:05 PM",
+      "home_team": "LV",
+      "pool_game_id": "251"
+    },
+    {
+      "favorite": "SEA",
+      "underdog": "NYG",
+      "points": 7.0,
+      "raw": "NYG at SEA (home -7)",
+      "kickoff": "Sun. Dec. 13 - 04:25 PM",
+      "home_team": "SEA",
+      "pool_game_id": "253"
+    },
+    {
+      "favorite": "SF",
+      "underdog": "LA",
+      "points": 6.0,
+      "raw": "LA at SF (home -6)",
+      "kickoff": "Sun. Dec. 13 - 04:25 PM",
+      "home_team": "SF",
+      "pool_game_id": "254"
+    },
+    {
+      "favorite": "BUF",
+      "underdog": "GB",
+      "points": 2.5,
+      "raw": "BUF at GB (home +2.5)",
+      "kickoff": "Sun. Dec. 13 - 08:20 PM",
+      "home_team": "GB",
+      "pool_game_id": "255"
+    },
+    {
+      "favorite": "JAX",
+      "underdog": "PIT",
+      "points": 6.5,
+      "raw": "PIT at JAX (home -6.5)",
+      "kickoff": "Mon. Dec. 14 - 08:15 PM",
+      "home_team": "JAX",
+      "pool_game_id": "256"
+    }
+  ]
+}
