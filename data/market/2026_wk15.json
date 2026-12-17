@@ -1,0 +1,120 @@
+{
+  "season": 2026,
+  "week": 15,
+  "source": "nflverse (daily snapshot)",
+  "fetched_at": "2026-12-17T21:42:20Z",
+  "quotes": [
+    {
+      "away_team": "ATL",
+      "home_team": "WAS",
+      "home_spread": 5.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "BAL",
+      "home_team": "PIT",
+      "home_spread": 2.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "CHI",
+      "home_team": "BUF",
+      "home_spread": 3.0,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "CIN",
+      "home_team": "CAR",
+      "home_spread": -3.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "CLE",
+      "home_team": "NYG",
+      "home_spread": 3.0,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "DAL",
+      "home_team": "LA",
+      "home_spread": 3.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "DEN",
+      "home_team": "LV",
+      "home_spread": -7.0,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "DET",
+      "home_team": "MIN",
+      "home_spread": 4.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "IND",
+      "home_team": "TEN",
+      "home_spread": -1.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "JAX",
+      "home_team": "HOU",
+      "home_spread": 3.0,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "MIA",
+      "home_team": "GB",
+      "home_spread": 13.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "NE",
+      "home_team": "KC",
+      "home_spread": 10.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "NO",
+      "home_team": "TB",
+      "home_spread": 6.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "NYJ",
+      "home_team": "ARI",
+      "home_spread": -5.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "SEA",
+      "home_team": "PHI",
+      "home_spread": -11.5,
+      "books": 0,
+      "spread_of_books": 0.0
+    },
+    {
+      "away_team": "SF",
+      "home_team": "LAC",
+      "home_spread": -10.0,
+      "books": 0,
+      "spread_of_books": 0.0
+    }
+  ]
+}
